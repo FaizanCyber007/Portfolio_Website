@@ -41,7 +41,8 @@ export default function Hero() {
   return (
     <section
       id="home"
-      className="min-h-screen relative overflow-hidden flex items-center justify-center bg-gradient-to-br from-gray-900 via-slate-900 to-black"
+      className="min-h-screen relative overflow-hidden flex items-center justify-center bg-gradient-to-br from-gray-900 via-slate-900 to-black pt-24 sm:pt-28 lg:pt-12"
+      style={{ zIndex: 1 }}
     >
       {/* Dark Professional Background */}
       <div className="absolute inset-0 bg-gradient-to-br from-gray-900 via-slate-900 to-black">
@@ -78,23 +79,23 @@ export default function Hero() {
         />
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 relative z-10">
-        <div className="grid lg:grid-cols-2 gap-12 items-center">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-0">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
           {/* Left Column - Text Content */}
-          <div className="text-center lg:text-left animate-slide-right">
-            <div className="mb-8">
-              <h1 className="text-5xl md:text-6xl xl:text-7xl font-bold font-poppins mb-6 leading-tight">
+          <div className="text-center lg:text-left animate-slide-right order-2 lg:order-1 space-y-6 lg:space-y-8">
+            <div className="mb-6 lg:mb-8">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl xl:text-7xl font-bold font-poppins mb-4 lg:mb-6 leading-tight">
                 <span className="text-white">Hello, I'm </span>
                 <span
-                  className="gradient-navy block lg:inline glitch glow-navy"
+                  className="gradient-navy block sm:inline lg:block glitch glow-navy"
                   data-text="Faizan"
                 >
                   Faizan Javed
                 </span>
               </h1>
 
-              <div className="h-20 mb-8">
-                <h2 className="text-2xl md:text-3xl xl:text-4xl font-inter font-light text-gray-200">
+              <div className="h-16 sm:h-20 mb-6 lg:mb-8">
+                <h2 className="text-xl sm:text-2xl md:text-3xl xl:text-4xl font-inter font-light text-gray-200">
                   I'm a{" "}
                   <span className="gradient-text font-semibold typewriter animate-dark-pulse">
                     {displayText}
@@ -102,7 +103,7 @@ export default function Hero() {
                 </h2>
               </div>
 
-              <p className="text-lg xl:text-xl mb-12 text-gray-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-inter animate-fade-in">
+              <p className="text-base sm:text-lg xl:text-xl mb-8 lg:mb-12 text-gray-300 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-inter animate-fade-in px-4 sm:px-0">
                 A passionate{" "}
                 <span className="gradient-text font-semibold">
                   BSCS student
@@ -125,10 +126,10 @@ export default function Hero() {
             </div>
 
             {/* Enhanced CTA Buttons - Dark Theme */}
-            <div className="flex flex-col sm:flex-row gap-6 justify-center lg:justify-start mb-12 animate-slide-up">
+            <div className="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center lg:justify-start mb-8 lg:mb-12 animate-slide-up px-4 sm:px-0">
               <a
                 href="#projects"
-                className="group btn-primary px-8 py-4 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 magnetic font-poppins glow-navy"
+                className="group btn-primary px-6 sm:px-8 py-3 sm:py-4 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 magnetic font-poppins glow-navy text-sm sm:text-base"
               >
                 <i className="fas fa-rocket mr-2 group-hover:animate-bounce"></i>
                 View My Work
@@ -136,7 +137,7 @@ export default function Hero() {
               <a
                 href="/Faizan_Javed.pdf"
                 download="Faizan_Javed_CV.pdf"
-                className="group btn-secondary px-8 py-4 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 magnetic font-poppins"
+                className="group btn-secondary px-6 sm:px-8 py-3 sm:py-4 rounded-xl font-semibold transition-all duration-300 transform hover:scale-105 magnetic font-poppins text-sm sm:text-base"
               >
                 <i className="fas fa-download mr-2 group-hover:animate-bounce"></i>
                 Download CV
@@ -144,9 +145,13 @@ export default function Hero() {
             </div>
 
             {/* Enhanced Social Links - Dark Theme */}
-            <div className="flex justify-center lg:justify-start space-x-6 animate-fade-in">
+            <div className="flex justify-center lg:justify-start space-x-4 sm:space-x-6 animate-fade-in mb-12 lg:mb-0">
               {[
-                { icon: "fab fa-github", href: "https://github.com/FaizanCyber007", color: "hover:text-white" },
+                {
+                  icon: "fab fa-github",
+                  href: "https://github.com/FaizanCyber007",
+                  color: "hover:text-white",
+                },
                 {
                   icon: "fab fa-linkedin",
                   href: "https://www.linkedin.com/in/faizan-javed-b0267426a/",
@@ -166,7 +171,7 @@ export default function Hero() {
                 <a
                   key={index}
                   href={social.href}
-                  className={`text-2xl text-gray-400 ${social.color} transition-all duration-300 transform hover:scale-125 magnetic glass-card p-3 rounded-full hover:shadow-lg`}
+                  className={`text-xl sm:text-2xl text-gray-400 ${social.color} transition-all duration-300 transform hover:scale-125 magnetic glass-card p-2 sm:p-3 rounded-full hover:shadow-lg`}
                   style={{ animationDelay: `${1.2 + index * 0.1}s` }}
                 >
                   <i className={social.icon}></i>
@@ -176,10 +181,10 @@ export default function Hero() {
           </div>
 
           {/* Right Column - Profile Image */}
-          <div className="flex justify-center lg:justify-end animate-slide-left">
+          <div className="flex justify-center lg:justify-end animate-slide-left order-1 lg:order-2">
             <div className="relative">
               {/* Main Profile Image */}
-              <div className="relative w-80 h-80 xl:w-96 xl:h-96">
+              <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 xl:w-96 xl:h-96">
                 <div className="absolute inset-0 bg-gradient-to-br from-navy-400 to-blue-500 rounded-full animate-morph shadow-2xl"></div>
                 <div className="absolute inset-2 glass-card rounded-full overflow-hidden border-4 border-white/10">
                   <img
@@ -197,14 +202,14 @@ export default function Hero() {
                 </div>
 
                 {/* Floating Icons */}
-                <div className="absolute -top-4 -right-4 w-16 h-16 glass-card rounded-full flex items-center justify-center animate-bounce-gentle shadow-lg">
-                  <i className="fas fa-code text-2xl text-navy-400"></i>
+                <div className="absolute -top-2 sm:-top-4 -right-2 sm:-right-4 w-12 h-12 sm:w-16 sm:h-16 glass-card rounded-full flex items-center justify-center animate-bounce-gentle shadow-lg">
+                  <i className="fas fa-code text-lg sm:text-2xl text-navy-400"></i>
                 </div>
-                <div className="absolute -top-2 -right-2 w-8 h-8 glass-card rounded-full flex items-center justify-center">
-                  <i className="fas fa-laptop-code text-2xl text-blue-400"></i>
+                <div className="absolute -top-1 sm:-top-2 -right-1 sm:-right-2 w-6 h-6 sm:w-8 sm:h-8 glass-card rounded-full flex items-center justify-center">
+                  <i className="fas fa-laptop-code text-sm sm:text-lg text-blue-400"></i>
                 </div>
-                <div className="absolute -bottom-2 -left-2 w-6 h-6 glass-card rounded-full flex items-center justify-center">
-                  <i className="fas fa-palette text-lg text-gray-400"></i>
+                <div className="absolute -bottom-1 sm:-bottom-2 -left-1 sm:-left-2 w-5 h-5 sm:w-6 sm:h-6 glass-card rounded-full flex items-center justify-center">
+                  <i className="fas fa-palette text-xs sm:text-sm text-gray-400"></i>
                 </div>
 
                 {/* Glow Effect */}
@@ -212,10 +217,10 @@ export default function Hero() {
               </div>
 
               {/* Status Badge */}
-              <div className="absolute -bottom-6 left-1/2 transform -translate-x-1/2 glass-card px-6 py-2 rounded-full">
+              <div className="absolute -bottom-4 sm:-bottom-6 left-1/2 transform -translate-x-1/2 glass-card px-3 sm:px-6 py-1 sm:py-2 rounded-full">
                 <div className="flex items-center space-x-2">
                   <div className="w-2 h-2 bg-green-400 rounded-full animate-ping"></div>
-                  <span className="text-sm font-medium text-white">
+                  <span className="text-xs sm:text-sm font-medium text-white">
                     Available for Work
                   </span>
                 </div>
@@ -225,10 +230,12 @@ export default function Hero() {
         </div>
 
         {/* Scroll Indicator */}
-        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-gentle">
-          <div className="glass-card flex flex-col items-center text-gray-400 px-4 py-2 rounded-full">
-            <span className="text-sm mb-1 font-inter">Scroll Down</span>
-            <i className="fas fa-chevron-down text-lg animate-bounce"></i>
+        <div className="absolute bottom-4 sm:bottom-8 left-1/2 transform -translate-x-1/2 animate-bounce-gentle lg:block hidden">
+          <div className="glass-card flex flex-col items-center text-gray-400 px-3 sm:px-4 py-1 sm:py-2 rounded-full">
+            <span className="text-xs sm:text-sm mb-1 font-inter">
+              Scroll Down
+            </span>
+            <i className="fas fa-chevron-down text-sm sm:text-lg animate-bounce"></i>
           </div>
         </div>
       </div>

@@ -2,15 +2,30 @@ import React from "react";
 
 export default function About() {
   const stats = [
-    { label: "Years Experience", value: "3+", icon: "fas fa-calendar-alt", color: "text-blue-400" },
+    {
+      label: "Years Experience",
+      value: "3+",
+      icon: "fas fa-calendar-alt",
+      color: "text-blue-400",
+    },
     {
       label: "Projects Completed",
       value: "20+",
       icon: "fas fa-project-diagram",
-      color: "text-green-400"
+      color: "text-green-400",
     },
-    { label: "Leadership Roles", value: "5+", icon: "fas fa-users", color: "text-purple-400" },
-    { label: "CGPA", value: "3.58/4.00", icon: "fas fa-graduation-cap", color: "text-cyan-400" },
+    {
+      label: "Leadership Roles",
+      value: "5+",
+      icon: "fas fa-users",
+      color: "text-purple-400",
+    },
+    {
+      label: "CGPA",
+      value: "3.58/4.00",
+      icon: "fas fa-graduation-cap",
+      color: "text-cyan-400",
+    },
   ];
 
   const highlights = [
@@ -41,10 +56,7 @@ export default function About() {
   ];
 
   return (
-    <section
-      id="about"
-      className="section-padding relative overflow-hidden"
-    >
+    <section id="about" className="section-padding relative overflow-hidden">
       {/* Background Elements */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-blue-500/5 to-transparent"></div>
       <div className="absolute top-20 left-20 w-64 h-64 bg-blue-500/10 rounded-full blur-3xl"></div>
@@ -52,26 +64,26 @@ export default function About() {
 
       <div className="container-custom relative z-10">
         {/* Section Header */}
-                {/* Section Header */}
-        <div className="text-center mb-16 animate-slideInUp">
-          <h2 className="text-4xl md:text-5xl font-bold font-poppins mb-6">
+        <div className="text-center mb-12 lg:mb-16 animate-slideInUp px-4 sm:px-0">
+          <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold font-poppins mb-4 lg:mb-6">
             <span className="gradient-text">Know More About Me</span>
           </h2>
-          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto mb-6 rounded-full"></div>
-          <p className="text-slate-400 text-lg font-inter max-w-2xl mx-auto">
-            I'm Faizan Javed, a passionate BSCS student and full-stack developer with expertise in modern web technologies
+          <div className="w-24 h-1 bg-gradient-to-r from-blue-500 to-purple-500 mx-auto mb-4 lg:mb-6 rounded-full"></div>
+          <p className="text-slate-400 text-base sm:text-lg font-inter max-w-2xl mx-auto px-4">
+            I'm Faizan Javed, a passionate BSCS student and full-stack developer
+            with expertise in modern web technologies
           </p>
         </div>
 
-        <div className="grid lg:grid-cols-2 gap-16 items-center mb-20">
+        <div className="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center mb-12 lg:mb-20">
           {/* Left Column - Personal Info */}
           <div className="animate-slide-right">
-            <div className="glass-card p-8 rounded-2xl border border-white/10">
-              <div className="mb-8">
-                <h3 className="text-3xl font-bold text-white mb-4 font-poppins">
+            <div className="glass-card p-4 sm:p-6 lg:p-8 rounded-2xl border border-white/10">
+              <div className="mb-6 lg:mb-8">
+                <h3 className="text-2xl sm:text-3xl font-bold text-white mb-4 font-poppins">
                   I'm Faizan Javed
                 </h3>
-                <p className="text-blue-400 text-lg font-semibold mb-6">
+                <p className="text-blue-400 text-base sm:text-lg font-semibold mb-4 lg:mb-6">
                   BSCS Student & Full Stack Developer
                 </p>
               </div>
@@ -217,7 +229,9 @@ export default function About() {
               <div className="text-3xl font-bold text-white mb-2 font-poppins">
                 {stat.value}
               </div>
-              <div className="text-slate-400 font-medium font-inter">{stat.label}</div>
+              <div className="text-slate-400 font-medium font-inter">
+                {stat.label}
+              </div>
             </div>
           ))}
         </div>
